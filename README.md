@@ -2,8 +2,6 @@
 
 A retrieval pipeline that picks an evidence budget per question: a small hybrid result, a large reranked result, or a long-context read of the top document. A logistic-regression router makes that choice from the first retrieval pass. It does not call the language model to decide.
 
-The design is in [docs/system-design.md](docs/system-design.md). The generator in that doc is Grok. This repo uses the OpenAI Agents SDK instead.
-
 Status: dependencies and package layout are in place. Ingest, retrieval, the router, eval, and the API are not implemented yet. `src/answer/agent.py` is the Agents SDK setup.
 
 ## Stack
