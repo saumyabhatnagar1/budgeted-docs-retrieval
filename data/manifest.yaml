@@ -1,0 +1,216 @@
+# Latest English NIST SP 800 revision whose PDF answered at nvlpubs.
+# Checked 17 December 2026. 106 documents. sha256 is filled when ingest stores the bytes.
+documents:
+  - id: NIST SP 800-12r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-12r1.pdf
+    sha256: 1baa0b89fc554c15b465b6a974be0a63b08124bf5d5987d34e0965fbafea4a2e
+  - id: NIST SP 800-37r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf
+  - id: NIST SP 800-38B
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-38B.pdf
+  - id: NIST SP 800-38F
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-38F.pdf
+  - id: NIST SP 800-38G
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-38G.pdf
+  - id: NIST SP 800-40r4
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf
+  - id: NIST SP 800-46r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-46r2.pdf
+  - id: NIST SP 800-52r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-52r2.pdf
+  - id: NIST SP 800-53B
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53B.pdf
+  - id: NIST SP 800-53r5
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
+  - id: NIST SP 800-53Ar5
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf
+  - id: NIST SP 800-56Cr2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Cr2.pdf
+  - id: NIST SP 800-56Br2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Br2.pdf
+  - id: NIST SP 800-56Ar3
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Ar3.pdf
+  - id: NIST SP 800-57pt1r5
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf
+  - id: NIST SP 800-57pt2r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt2r1.pdf
+  - id: NIST SP 800-57pt3r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt3r1.pdf
+  - id: NIST SP 800-61r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
+  - id: NIST SP 800-63A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63A.pdf
+  - id: NIST SP 800-63B
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B.pdf
+  - id: NIST SP 800-63C
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63C.pdf
+  - id: NIST SP 800-63Bsup1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63Bsup1.pdf
+  - id: NIST SP 800-66r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-66r2.pdf
+  - id: NIST SP 800-67r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-67r2.pdf
+  - id: NIST SP 800-70r4
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-70r4.pdf
+  - id: NIST SP 800-77r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-77r1.pdf
+  - id: NIST SP 800-82r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r2.pdf
+  - id: NIST SP 800-83r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-83r1.pdf
+  - id: NIST SP 800-87r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-87r2.pdf
+  - id: NIST SP 800-88r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf
+  - id: NIST SP 800-90B
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90B.pdf
+  - id: NIST SP 800-90Ar1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90Ar1.pdf
+  - id: NIST SP 800-101r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-101r1.pdf
+  - id: NIST SP 800-108r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-108r1.pdf
+  - id: NIST SP 800-114r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-114r1.pdf
+  - id: NIST SP 800-116r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-116r1.pdf
+  - id: NIST SP 800-121r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-121r2.pdf
+  - id: NIST SP 800-124r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-124r2.pdf
+  - id: NIST SP 800-125B
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-125B.pdf
+  - id: NIST SP 800-125Ar1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-125Ar1.pdf
+  - id: NIST SP 800-126A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-126A.pdf
+  - id: NIST SP 800-126r3
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-126r3.pdf
+  - id: NIST SP 800-128
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf
+  - id: NIST SP 800-130
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-130.pdf
+  - id: NIST SP 800-131Ar2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf
+  - id: NIST SP 800-133r2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-133r2.pdf
+  - id: NIST SP 800-137A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-137A.pdf
+  - id: NIST SP 800-140F
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-140F.pdf
+  - id: NIST SP 800-140A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-140A.pdf
+  - id: NIST SP 800-140E
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-140E.pdf
+  - id: NIST SP 800-140
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-140.pdf
+  - id: NIST SP 800-140Br1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-140Br1.pdf
+  - id: NIST SP 800-140Dr2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-140Dr2.pdf
+  - id: NIST SP 800-140Cr2
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-140Cr2.pdf
+  - id: NIST SP 800-147B
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-147B.pdf
+  - id: NIST SP 800-150
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-150.pdf
+  - id: NIST SP 800-152
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-152.pdf
+  - id: NIST SP 800-156
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-156.pdf
+  - id: NIST SP 800-157
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-157.pdf
+  - id: NIST SP 800-160
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-160.pdf
+  - id: NIST SP 800-160v1r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-160v1r1.pdf
+  - id: NIST SP 800-160v2r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-160v2r1.pdf
+  - id: NIST SP 800-161r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1.pdf
+  - id: NIST SP 800-162
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf
+  - id: NIST SP 800-163r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-163r1.pdf
+  - id: NIST SP 800-165
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-165.pdf
+  - id: NIST SP 800-166
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-166.pdf
+  - id: NIST SP 800-167
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-167.pdf
+  - id: NIST SP 800-168
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-168.pdf
+  - id: NIST SP 800-170
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-170.pdf
+  - id: NIST SP 800-171r3
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf
+  - id: NIST SP 800-171Ar3
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171Ar3.pdf
+  - id: NIST SP 800-172A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172A.pdf
+  - id: NIST SP 800-172
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172.pdf
+  - id: NIST SP 800-175A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175A.pdf
+  - id: NIST SP 800-175Br1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175Br1.pdf
+  - id: NIST SP 800-176
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-176.pdf
+  - id: NIST SP 800-177r1
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-177r1.pdf
+  - id: NIST SP 800-178
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-178.pdf
+  - id: NIST SP 800-179
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-179.pdf
+  - id: NIST SP 800-181
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-181.pdf
+  - id: NIST SP 800-182
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-182.pdf
+  - id: NIST SP 800-183
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-183.pdf
+  - id: NIST SP 800-184
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-184.pdf
+  - id: NIST SP 800-185
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-185.pdf
+  - id: NIST SP 800-186
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf
+  - id: NIST SP 800-187
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-187.pdf
+  - id: NIST SP 800-189
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-189.pdf
+  - id: NIST SP 800-190
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-190.pdf
+  - id: NIST SP 800-192
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-192.pdf
+  - id: NIST SP 800-193
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-193.pdf
+  - id: NIST SP 800-195
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-195.pdf
+  - id: NIST SP 800-202
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-202.pdf
+  - id: NIST SP 800-203
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-203.pdf
+  - id: NIST SP 800-204
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204.pdf
+  - id: NIST SP 800-204B
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204B.pdf
+  - id: NIST SP 800-204C
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204C.pdf
+  - id: NIST SP 800-204A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204A.pdf
+  - id: NIST SP 800-205
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-205.pdf
+  - id: NIST SP 800-206
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-206.pdf
+  - id: NIST SP 800-207
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf
+  - id: NIST SP 800-208
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-208.pdf
+  - id: NIST SP 800-209
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-209.pdf
+  - id: NIST SP 800-210
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-210.pdf
+  - id: NIST SP 800-211
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-211.pdf
+  - id: NIST SP 800-213A
+    source: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-213A.pdf
